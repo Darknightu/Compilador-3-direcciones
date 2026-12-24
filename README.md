@@ -6,4 +6,4 @@ Proyecto final del curso OLC2.
 python main.py
 
 ## Autor
-Tu nombre
+Carlos Prera
