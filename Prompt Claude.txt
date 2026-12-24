@@ -1,0 +1,14 @@
+En python necesito hacer un compilador que analice un codigo y realice las 7 fases del compilador: Analisis lexico, sintactico(arbol sintactico), semantico(Arbol anotado),el codigo intermedio(codigo de 3 direcciones), la optimizacion,generacion de codigo y la ejecucion(mostrar los resultados).
+
+El programa tiene que tener un apartado donde se pueda ingresar codigo normal por ejemplo:
+
+```python
+a = 10;
+    if (a > 3 and not (a == 5)) { b = a + 1; } else { b = 0; }
+    while (a > 0 or b < 5) { a = a - 1; }
+    do { b = b + 1; } while (b < 10 and not a == 3);
+```
+
+un apartado a la derecha que muestre el resultado de la compilacion, ademas cada apartado del proceso debe tener un menustrip para ir seleccionando sub-ventanas donde se vea que se hizo en cada paso y cual es su resultado por ejemplo del analisis lexico la tabla de tokens, del analisis sintactico su arbol, etc. Usando lenguaje C# para manejo de las reglas de lenguaje que se va a evaluar, tiene que tener un botón de reproducir(paso a paso todas las fases) y un apartado para medir la memoria que se asigna a cada valor declarado u operación realizada.
+
+Ademas debe haber un apartado para señalar errores, recolectarlos y mostrarlos junto con sus respectivas notas de que tipo de error es y de que fase del compilador corresponde.
